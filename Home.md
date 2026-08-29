@@ -1,1 +1,1 @@
-Welcome to Girja's NET-150-Network-Fundamentals wiki!
+**Welcome to Girja's Tech Journal for NET-150-Network-Fundamentals.** 
