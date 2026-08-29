@@ -1,1 +1,0 @@
-**This is Girja's new Tech Journal for NET-150-Network-Fundamentals.** 
