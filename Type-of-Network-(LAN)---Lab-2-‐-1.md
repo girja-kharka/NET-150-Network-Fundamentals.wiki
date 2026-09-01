@@ -20,4 +20,22 @@
 **Star-Mesh Topology** is where two core network designs that arrange devices and route data differently but one of disadvantage is that most of this have a single point of failure. 
 
 
+***
+
+
+
+### Packet Tracer
+
+From my understanding on lab 2-1 (Intro to Packet Tracer and Deploying/Pinging Devices) I learned on what kind of cable is being used or can be used to connect and configure the devices into the network. 
+
+
+**LAB Document Link**
+
+https://docs.google.com/document/d/18sYEGYmYkphGJ5Xn02ptCggHjyYmBscboUhUo1eR3_w/edit?tab=t.0
+
+
+
+
+
+
 
