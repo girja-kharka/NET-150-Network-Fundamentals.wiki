@@ -37,8 +37,24 @@ The first 3 bytes(24 bits) is assigned by the manufacture and the last 3 bytes (
 
 ***
 
+## LAB 
+
+**Wireshark** : gained more understanding on the MAC source and destination address. 
+
+**Useful Command and Instructions** : 
+
+ip a(same as Ipconfig in windows)
+
+icmp (Wireshark filter)
+
+ip route show (record the IP address of the default gateway)
+
+**Errors during the lab** : Confused over the source and destination MAC Address. But I got it figured out I think. 
 
 
+**Lab Document**
+
+https://docs.google.com/document/d/18RHRgRImmKwY0bp7aoONXzTeKe3amnPq9xWnd65ScNM/edit?tab=t.0 
 
 **Reference**
 
