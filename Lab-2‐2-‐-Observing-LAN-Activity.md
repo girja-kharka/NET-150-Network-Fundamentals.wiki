@@ -8,7 +8,7 @@ Host ID: Second part of IP Address.
 
 MAC Address: Unique to every network adapter.
 
-IP address include both Network ID and Host ID (Net address in the beginning). 
+IP address include both Network ID and Host ID (Net ID in the beginning). 
 
 **Start of the Network(IPv4)**
  
