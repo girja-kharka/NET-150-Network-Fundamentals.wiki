@@ -1,4 +1,4 @@
-**Network Addressing** 
+# Network Addressing
 
 3 components to a computers network address.
 
