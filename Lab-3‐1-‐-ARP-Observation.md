@@ -8,5 +8,5 @@
 
 ## Address Resolution Protocol (ARP)
 
-**ARP is used to map the logical network(IP Address) to a physical address(MAC Address) on a LAN.
+**ARP is used to map the logical network(IP Address) to a physical address(MAC Address) on a LAN.**
 
