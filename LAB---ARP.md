@@ -12,18 +12,18 @@
 
 ### Lab 3-1 - ARP Observation
 
-A brief (one sentence) summary describing what you did in the lab.
+**In this lab we looked at the ARP broadcast and how to identify the MAC address of the network devices.** 
+
+**Useful Commands :**
+
+sudo ip -s -s neigh flush all / arp -d - Clear the arp cache
 
 
-
-Any commands or instructions that you found useful and will need to use again in the future.
-
+**Problems during the LAB : N/A**
 
 
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+LAB Document Link : 
 
-
-
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+https://docs.google.com/document/d/1daXn47BBWSDNXQCIicEj4ljXtUsKcZDD-RshADiIyPw/edit?tab=t.0
 
 
