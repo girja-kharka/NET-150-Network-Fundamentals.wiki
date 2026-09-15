@@ -1,0 +1,44 @@
+# Subnetting 
+
+**Segments in a network for better performance, security, and easy troubleshooting.**
+
+# Network Addressing: IP Address
+
+**IP Address includes both the Network ID (zip code) and Host ID**
+
+**Net ID is always at the beginning of the address**
+
+# Network Addressing: IP Address (3)
+
+• Example:
+
+**Binary IP Address:**
+
+10000001101010100001001011011100
+
+**Translated to dotted decimal:**
+
+129.170.18.220
+
+**Subnet mask** is /24
+
+Means first 24 bits are Network ID
+
+So,
+
+**Network ID** is 129.170.18
+
+**Host ID** is 220
+
+<img width="1000" height="573" alt="{33FE94F2-50E4-4996-9A34-B5CA65A2730E}" src="https://github.com/user-attachments/assets/b49184bf-b842-4e11-91c0-8293ccb77fab" />
+
+
+
+
+
+
+
+
+
+
+ 
