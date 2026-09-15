@@ -32,7 +32,25 @@ So,
 
 <img width="1000" height="573" alt="{33FE94F2-50E4-4996-9A34-B5CA65A2730E}" src="https://github.com/user-attachments/assets/b49184bf-b842-4e11-91c0-8293ccb77fab" />
 
+## IP Address Classes
 
+**• Initially, IP addresses were split up into ranges called “classes”.**
+
+• Class A = 1.0.0.0 – 127.255.255.255 (SNM = /8)
+
+**o Typically for ISPs and large corporations**
+
+• Class B = 128.0.0.0 – 191.255.255.255 (SNM = /16
+
+**o Typically for universities and medium-sized businesses**
+
+• Class C = 192.0.0.0 – 223.255.255.255 (SNM = /24)
+
+**o Typically for small businesses and home networks**
+
+• Class D and E do exist but are not applicable here.
+
+**o Multicasting (i.e. streaming and stock market data) and research**
 
 
 
