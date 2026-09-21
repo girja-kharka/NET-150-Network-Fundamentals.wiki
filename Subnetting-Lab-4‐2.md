@@ -61,7 +61,9 @@ So,
 **Subnetting and Host address Calculations** : started from each subnet (192.168.1.0/27) then within each subnet's block I found the first usable IP address, gateway and the broadcast IP. 
 
 
+**LAB LINK**
 
+https://docs.google.com/document/d/1fNrmb40wUs0sAFr3Pa444Exc8558j8x61o_3yteM-HY/edit?tab=t.0
 
 
 
