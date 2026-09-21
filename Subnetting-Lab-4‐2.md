@@ -52,7 +52,13 @@ So,
 
 **o Multicasting (i.e. streaming and stock market data) and research**
 
+### Lab 4-2 Subnetting 
 
+**PC Configurations** : Entered the calculated IP address, subnet mask, and the default gateway on each PC. 
+
+**How PDUs worked** : used the PDU tool to send ICMP based test similar to a network ping as a result we could see if it was successful or it failed. 
+
+**Subnetting and Host address Calculations** : started from each subnet (192.168.1.0/27) then within each subnet's block I found the first usable IP address, gateway and the broadcast IP. 
 
 
 
