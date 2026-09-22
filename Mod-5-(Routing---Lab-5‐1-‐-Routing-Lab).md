@@ -67,3 +67,19 @@ o **Command is:** copy running-config startup-config (or abbreviated)
 **• “ip address 192.168.3.100 255.255.255.0” will assign an IP to an interface**
 
 **• ”no ip address 192.168.3.100 255.255.255.0” will remove that IP from the interface**
+
+
+# Lab 5-1 - Routing Lab
+
+**How did you connect to a router?**
+
+**I assigned IP address and subnet mask to the interfaces and connected the nodes with the copper straight through cable.**
+
+**Useful Command :**
+
+show ip route (Display routing table on a router)
+
+netstat -r (on a PCs command terminal)
+
+ 
+
