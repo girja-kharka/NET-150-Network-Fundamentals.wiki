@@ -81,5 +81,8 @@ show ip route (Display routing table on a router)
 
 netstat -r (on a PCs command terminal)
 
- 
+### LAB DOCUMENT
+
+https://docs.google.com/document/d/1rqI5mpThB70vMBoMhhB4c7AxfEWOE1mPPJvD9sHxvbs/edit?tab=t.0
+
 
