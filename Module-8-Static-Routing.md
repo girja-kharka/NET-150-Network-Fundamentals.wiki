@@ -52,3 +52,6 @@ o Does not scale well – Imagine having to do that for 100’s of networks on d
 • **Dynamic:**
 
 o Use protocols so that the routers can send routing table information to their neighbors! 
+
+
+
