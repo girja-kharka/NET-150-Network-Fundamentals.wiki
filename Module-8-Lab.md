@@ -15,3 +15,7 @@
 
 **And at the end is the network address which you want the packets or the data to return.**
 
+Lab Document Link: 
+
+https://docs.google.com/document/d/1ntFrvQv_NNv6yuAYEJoQYpdQUvgZkl0bgDUIPZR-Mt0/edit?tab=t.0
+
