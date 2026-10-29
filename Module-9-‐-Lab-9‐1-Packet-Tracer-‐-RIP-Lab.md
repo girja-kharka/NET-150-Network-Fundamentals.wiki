@@ -2,7 +2,7 @@
 
 In this lab all I did was set up a static route between different subnet. And after setting up the static route I watched how the data/packets traverse through the network using the RIP filter in the simulation.  
 
-**Any Problems**
+**Troubleshooting steps**
 
 N/a
 
