@@ -67,21 +67,28 @@ WPA2 Authentication:
 ## Managing AP- Methods
 
 **Direct Control:**
+
 * Standalone AP’s that are configured independently
 * AKA “Fat AP”
 * Good for single AP’s/small business/home
+
 **Controller-Based**
+
 * AP’s get their configuration from a central controller
 * Central controller is a hardware appliance or VM in the data center
 * Great for multi-AP deployments and widely used
 * AKA “Thin AP’s”
+
 **Cluster:**
+
 * Newer method
 * AP’s connect to each other over the network - form P2P/Mesh
 * Make configurations on 1 AP and distributed to others
 * No controller
 * Great for installations with a few AP’s and relatively simple config
+
 **Controller-Less**
+
 * AP’s get their configuration from a cloud-based service
 * Supported by specific vendor- like a “controller in the Cloud”
 * Manage through admin portal
