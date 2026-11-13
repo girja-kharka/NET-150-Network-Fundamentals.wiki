@@ -73,7 +73,7 @@ A switch port that carries traffic for only one VLAN, typically connecting to an
 A switch port that carries traffic for multiple VLANs, typically connecting switches or a switch to a router.
 
 
-##Switching vs. Routing
+## Switching vs. Routing
 
 - Switching: Connects devices within the same local network (LAN) using MAC addresses.
 
