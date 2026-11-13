@@ -56,4 +56,18 @@ Example: PC connection | Example: Switch-to-switch connection
 </html>
 
 
+## IGP (Interior Gateway Protocol)
 
+A routing protocol used to exchange routing information within one autonomous system (AS).
+
+## EGP (Exterior Gateway Protocol)
+
+A routing protocol used to exchange routing information between different autonomous systems (AS).
+
+## Access Port
+
+A switch port that carries traffic for only one VLAN, typically connecting to an end device.
+
+## Trunk Port
+
+A switch port that carries traffic for multiple VLANs, typically connecting switches or a switch to a router.
