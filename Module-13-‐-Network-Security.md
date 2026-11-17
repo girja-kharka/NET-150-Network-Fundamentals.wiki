@@ -82,9 +82,22 @@
 
      o You will cover all of this in detail in future classes!
 
+**Availability:**
 
+**Keeping critical systems online and responsive is another goal of cyber-defense**
 
+**Denial-of-Service (DoS) attacks are a common network threat**
 
+o DDoS is Distributed Denial of Service
+
+o Using multiple systems in a coordinated attack against a target
+
+## Amplification Attack Prevention
+
+**Configure services correctly!**
+
+* Restrict the types of queries and from whom
+* Use Firewalls as added defense
 
 
 
